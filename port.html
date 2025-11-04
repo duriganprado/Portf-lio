@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seu Nome — Portfólio</title>
+  <meta name="description" content="Portfólio/CV profissional — elegante, moderno e responsivo." />
+
+  <!-- Google Fonts -->
+  <link href="port.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="grid">
+      <header class="cover" role="banner">
+        <div class="title-small">E AÍ, MEU NOME É</div>
+        <h1>Leonardo Durigan Prado</h1>
+        <div class="subtitle">VoIP & Redes | Analista de Suporte | Consultor Técnico</div>
+
+        <p class="muted">Sou um profissional com experiência em soluções de comunicação VoIP, atuando na implementação e manutenção de sistemas PABX, gateways e integrações entre plataformas. Trabalho com análise e otimização de chamadas SIP/RTP, garantindo qualidade e estabilidade nas conexões.
+Também possuo experiência com automação de disparo de SMS</p>
+
+        <div style="margin-top:18px" class="cta-row">
+          <a href="curriculo.pdf" class="btn" download>Contato</a>
+          <button class="btn ghost" id="toggleTheme">Fala Comigo</button>
+        </div>
+
+        <div class="meta">
+          <div>📍 Jales, SP</div>
+          <div>✉️ leonardo.prado12@fatec.sp.gov.br</div>
+          <div>🔗 linkedin.com/in/LeonardoPrado</div>
+        </div>
+      </header>
+
+      <aside class="side" aria-label="Informações rápidas">
+        <div>
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px">
+            <img src="baixados.png" alt="Foto de perfil" class="photo">
+            <div>
+              <div style="font-weight:600">Leonardo Durigan Prado</div>
+              <div class="muted">Analista de Suporte VoIP</div>
+            </div>
+          </div>
+
+          <div class="muted" style="margin-bottom:10px">Analista com foco em soluções de comunicação, automação de rotas e qualidade de serviço. Atuo em ambientes de alta disponibilidade, com experiência em VoIP, PABX e disparo de SMS.
+Sou formado em Sistemas para Internet e tenho interesse constante em aprimorar a performance e a confiabilidade das comunicações empresariais.</div>
+
+          <div style="margin-top:12px">
+            <div style="font-weight:700;margin-bottom:8px">Competências</div>
+            <div class="skills">
+              <div class="skill">SIP/TLS</div>
+              <div class="skill">RTP/Codec</div>
+              <div class="skill">Wireshark</div>
+              <div class="skill">Transcoding</div>
+              <div class="skill">SMS</div>
+              <div class="skill">VoIPCALLS</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-weight:700;margin-bottom:8px"></div>
+          <div class="muted"></div>
+          <div class="muted"></div>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a href="#" aria-label="LinkedIn"></a>
+            <a href="#" aria-label="GitHub"></a>
+            <a href="#" aria-label="WhatsApp"></a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="sections">
+      <section class="card">
+        <h3>Overview</h3>
+        <div class="muted">Nos últimos anos, atuei em projetos de interconexão VoIP, implementação de SBCs e desenvolvimento de automações para roteamento inteligente de chamadas.
+Participei também da implantação de recursos voltados à segurança e autenticidade das comunicações, como STIR/SHAKEN</div>
+      </section>
+
+      <section class="card">
+        <h3>Objetivos</h3>
+        <div class="muted">Nos próximos anos, pretendo liderar projetos de implantação VoIP em pequenas e médias empresas, contribuindo para a modernização e eficiência das comunicações corporativas. A médio prazo, busco atuar como arquiteto de soluções de comunicação, desenvolvendo projetos que integrem eficiência, segurança e escalabilidade em ambientes de voz e dados.</div>
+      </section>
+
+      <section class="card">
+        <h3>Experiências & Projetos</h3>
+        <div class="exp">
+          <div class="job">
+            <div class="info">
+              <div style="font-weight:700">GSVoIP</div>
+              <div class="period">2025 </div>
+              <div class="muted">Responsável pela implementação de PABX em empresas do interior, analisando operações para garantir qualidade, estabilidade e desempenho nas comunicações. Atuação voltada à otimização de fluxos de chamadas, melhoria de disponibilidade e suporte técnico especializado.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div style="margin-top:26px;display:grid;grid-template-columns:2fr 1fr;gap:20px">
+      <div class="card">
+        <h3>Fale comigo</h3>
+        <form id="contactForm" onsubmit="return false;">
+          <input type="text" id="name" placeholder="Seu nome" required />
+          <input type="email" id="email" placeholder="Seu e-mail" required />
+          <textarea id="message" placeholder="Mensagem"></textarea>
+          <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
+            <button class="btn" id="sendBtn">Enviar mensagem</button>
+            <div class="muted" style="font-size:13px">(formulário local — configure backend)</div>
+          </div>
+        </form>
+      </div>
+
+      <aside class="card">
+        <h3>Formação & Certificações</h3>
+        <div class="muted">Sistemas para Internet — Fatec Jales - Prof. José Camargo</div>
+        <div class="muted" style="margin-top:8px">Introdução ao SIP e Wireshark básico para VoIP</div>
+        <div class="muted" style="margin-top:8px">NMAP e WIRESHARK para Segurança da Informação</div>
+
+
+        <footer>© <span id="year"></span> </footer>
+      </aside>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
